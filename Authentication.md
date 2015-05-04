@@ -16,3 +16,6 @@ The reasons being:
 
 There is some potential problems around committee login, but we could mandate that committees have to use Google auth, or add SMS auth for committee / WASFF ? 
 
+I also think that the store should be operable without prior logging in, and with the emails being specified at check out, possibly per membership / merchandise (this accounts for when someone like Art or Fe need to buy tickets for their entire families in one transaction). We can then do a lookup based on email address, confirming disclaimers have been signed and email or provide some sort of signing screen on the website. (an advantage to email)
+
+I don't think that we should be terribly worried about the situation where someone buys a membership and puts in the wrong email address - we simply need to make it *very* clear that the specified address will become a member and that's that. There is potentially some membership database churn but we're going to have resolution problems anyway and we'll likely need to work out ways of resolving that outside this context. 
