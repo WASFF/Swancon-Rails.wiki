@@ -1,4 +1,4 @@
-### Brendan's opinions on auth
+## Brendan's opinions on auth
 
 I've been giving this a *lot* of thought, and I'm thinking we need to change how we authenticate when people want to use the site.
 
@@ -21,7 +21,7 @@ I also think that the store should be operable without prior logging in, and wit
 I don't think that we should be terribly worried about the situation where someone buys a membership and puts in the wrong email address - we simply need to make it *very* clear that the specified address will become a member and that's that. There is potentially some membership database churn but we're going to have resolution problems anyway and we'll likely need to work out ways of resolving that outside this context. 
 
 
-#Frames has been thinking about Log-In too
+## Frames has been thinking about Log-In too
 I was thinking we should be externalizing our log-in to use OAuth and/or OpenID.
 (Google authenticator, OAuth and OpenID all being 3 different related things)
 The whole: Log in with Google/Facebook/Twitter.
@@ -30,6 +30,7 @@ This solves the forgotten password.
 But onetime login links are a better idea.
 
 The processing being:
+
 1. Go to website,
 2. Request login link, provide email address
 3. Go to email account, 
@@ -39,7 +40,19 @@ The processing being:
 
 Is this correct?
 
-##Other uses for your account:
+## Michael's opinions on auth
+
+I recommend outsourcing identity management to OpenID Connect too. Bonus points for allowing association of more than one OIDC identity per user account. :stuck_out_tongue: 
+
+Relying on a single identity provider (eg. Google) will likely annoy those who have Reasons:tm: for not already having an identity there. Also, I expect that one day there will be convergence between the website users (who currently appear to be able to do little more than buy stuff) and livecon users programming the convention (oh wait, see "Other uses for your account below!").
+
+It probably is a good idea to allow multiple tickets under one account (even if only to handle tickets for children, or other people lacking email). Perhaps a user should be able to purchase tickets that can be marked (either at time of purchase, or later on if the user discovers they can't attend after all) as "not for themselves". The "disclaimer signed" flag would therefore belong to the ticket instead of (or in addition to) that of the user.
+
+I'm warming to the idea of one-time-login links though; it means that a user (or individual ticket) needs only an email address (or mobile number) associated with it, and it is no problem for multiple users/tickets to have the same email address/number. Note that a small number of users may find themselves having to unavoidably manually type a long URL if they wish to avoid using the website on a device other than where they received the email/SMS...
+
+(And speaking of disclaimers, one day there may be more than one (eg. "WASFF disclaimer v2.0", or "rebel empire disclaimer", or "LARP battle 2019 disclaimer", etc) so some thought into that may need to occur too. But I digress.)
+
+## Other uses for your account:
 At some point, we may wish to use the log in for other things.
 For example letting people log in to vote on Program Items.
 Or online voting on the Tin Ducks.
