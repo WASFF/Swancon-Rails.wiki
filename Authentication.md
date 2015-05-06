@@ -61,7 +61,7 @@ They use [OmniAuth](https://github.com/intridea/omniauth/)
 
 OmniAuth permits a [giant (like many dozen) range of Auth options](https://github.com/intridea/omniauth/wiki/List-of-Strategies) -- including the aforementioned Google, facebook, twitter...)
 
-
+(brendan) We used Omniauth for a while, allowing both Facebook and twitter logins. It seems like a great idea, until you realise that a non-trivial number of people have *multiple* of these logins (for ex. Twitter and Facebook), not necessarily with some sort of readable data that allows us to easily reconcile. So then you get into the situation where people have multiple accounts (Because they forget if they used twitter or Facebook to login). So then you need some sort of account merging system. It's not good. 
 
 # Other (future) uses for your account:
 At some point, we may wish to use the log in for other things.
