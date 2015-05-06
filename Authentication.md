@@ -52,7 +52,18 @@ I'm warming to the idea of one-time-login links though; it means that a user (or
 
 (And speaking of disclaimers, one day there may be more than one (eg. "WASFF disclaimer v2.0", or "rebel empire disclaimer", or "LARP battle 2019 disclaimer", etc) so some thought into that may need to occur too. But I digress.)
 
-## Other uses for your account:
+#What is the competition doing? 
+##Frames:
+To my knowledge there exists at least one other project with similar audience/requirements to SwancomCMS:
+[OpenConferenceware](https://github.com/osbridge/openconferenceware).
+(Actually It is much closer to a livecon alternitive, but still it has Auth.)
+They use [OmniAuth](https://github.com/intridea/omniauth/)
+
+OmniAuth permits a [giant (like many dozen) range of Auth options](https://github.com/intridea/omniauth/wiki/List-of-Strategies) -- including the aforementioned Google, facebook, twitter...)
+
+
+
+# Other (future) uses for your account:
 At some point, we may wish to use the log in for other things.
 For example letting people log in to vote on Program Items.
 Or online voting on the Tin Ducks.
